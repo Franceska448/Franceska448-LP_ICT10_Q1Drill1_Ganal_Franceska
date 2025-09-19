@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill #1</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; 
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .calculator {
+            text-align: center;
+            border: 2px solid #ccc;
+            border-radius: 12px;
+            padding: 20px 30px;
+            background: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 16px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #7a94a2; 
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #8397ab; 
+        }
+
+        p {
+            margin: 10px 0;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h2>Simple Average Calculator</h2>
+        <p>Score 1:</p>
+        <input id="score1" type="text">
+
+        <p>Score 2:</p>
+        <input id="score2" type="text">
+
+        <button py-click="compute_average">COMPUTE</button>
+        <p>Average: <span id="average"></span></p>
+        <p>Passed? <span id="result"></span></p>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
